@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Weather App</h1>
+        <div class="date-time">
+    <p id="current-date"></p>
+    <p id="current-time"></p>
+</div>
+<button id="theme-btn">🌙</button>
+        <div class="search-box">
+            <button id="location-btn">📍 Use My Location</button>
+            <input type="text" placeholder="Enter city name">
+            <button>🔍</button>
+        </div>
+<div id="loading" style="display: none;">
+    <h3>⏳ Loading...</h3>
+</div>
+        <div class="weather-info">
+<div class="history">
+    <h3>Recent Searches</h3>
+    <ul id="history-list"></ul>
+</div>
+<div class="forecast">
+    <h3>5-Day Forecast</h3>
+
+    <div id="forecast-container"></div>
+
+</div>
+<p id="current-location">📍 Detecting your location...</p>
+<p id="coordinates"></p>
+            <img id="weather-icon"
+                src="https://openweathermap.org/img/wn/01d@2x.png"
+                alt="Weather Icon">
+
+            <h2 id="city">lucknow</h2>
+
+            <h1 id="temperature">30°C</h1>
+<p id="min-max-temp"></p>
+            <p id="feels-like">Feels Like: 30°C</p>
+
+            <p id="description">Clear Sky</p>
+<div class="sun-time">
+
+    <p>🌅 <span id="sunrise">--:--</span></p>
+
+    <p>🌇 <span id="sunset">--:--</span></p>
+
+</div> 
+<div class="air-quality">
+
+    <h3>🌿 Air Quality</h3>
+
+    <p id="aqi">AQI: --</p>
+
+</div>
+            <div class="extra-details">
+
+    <div class="extra-box">
+        <h3>Pressure</h3>
+        <p id="pressure">-- hPa</p>
+    </div>
+
+    <div class="extra-box">
+        <h3>Visibility</h3>
+        <p id="visibility">-- km</p>
+    </div>
+
+    <div class="extra-box">
+        <h3>Humidity</h3>
+        <p id="humidity">60%</p>
+    </div>
+
+    <div class="extra-box">
+        <h3>Wind</h3>
+        <p id="wind">12 km/h</p>
+        <p id="wind-direction"></p>
+    </div>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
